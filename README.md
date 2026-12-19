@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-npx skills add Lambenthan/research-gap-verifier
+npx skills add fishball0703/research-gap-verifier
 ```
 
 ## 它做什么
